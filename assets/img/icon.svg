@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    path{fill:none;stroke:#b93004;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+    @media (prefers-color-scheme:dark){path{stroke:#fa8746}}
+  </style>
+  <!-- one hand-drawn loop that overshoots its start, like the scribble on the page -->
+  <path d="M16.5 17.5C23 10 38 7.5 48 14.5C57 21 58 38 50 47C42 56 24 57.5 15 48C7.5 40 9 24 20 16.5C26 12.5 30 11.5 33 12"/>
+</svg>
