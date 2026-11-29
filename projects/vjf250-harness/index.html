@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VJF250 내연기관 배선 하네스 · 한지훈</title>
+<meta name="description" content="학과 첫 포뮬러 출전에서 순정 VJF250 엔진 배선을 대회 규정에 맞게 다시 짠 프로젝트">
+<meta name="theme-color" content="#fcfaf6">
+<link rel="icon" href="../../assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/img/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<meta property="og:title" content="VJF250 내연기관 배선 하네스 · 한지훈">
+<meta property="og:description" content="학과 첫 포뮬러 출전에서 순정 VJF250 엔진 배선을 대회 규정에 맞게 다시 짠 프로젝트">
+<link rel="canonical" href="https://jihoonhan.pages.dev/projects/vjf250-harness/">
+<meta property="og:url" content="https://jihoonhan.pages.dev/projects/vjf250-harness/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://jihoonhan.pages.dev/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="한지훈">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VJF250 내연기관 배선 하네스 · 한지훈">
+<meta name="twitter:description" content="학과 첫 포뮬러 출전에서 순정 VJF250 엔진 배선을 대회 규정에 맞게 다시 짠 프로젝트">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" href="../../assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark'){document.documentElement.dataset.theme='dark';document.querySelector('meta[name=theme-color]').content='#0d1014'}}catch(e){}</script>
+</head>
+<body>
+<button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg></button>
+<main>
+  <a class="back" href="../../index.html">← 한지훈</a>
+  <h1 class="doc-title">VJF250 내연기관 배선 하네스</h1>
+  <p class="doc-meta">2026 · C-Formula (전남 영광) · FULL ACCEL 포뮬러팀 4명</p>
+  <article class="proj reveal d2">
+    <div class="art">
+      <span class="badge">하네스 · 진단</span>
+      <svg viewBox="0 0 440 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VJF250 배선 정리 요약: 커넥터 34개에 번호를 매기고 도로 주행용 전장품 7종을 제거했으며, 비상정지 스위치 두 개와 BOTS로 된 차단 회로를 추가했다. 검차 당일 BOTS 고장이 스타터 릴레이 손상으로 이어졌다.">
+        <rect class="win" x="24" y="16" width="392" height="250" rx="12"/>
+        <g class="dots"><circle cx="42" cy="34" r="4"/><circle cx="56" cy="34" r="4"/><circle cx="70" cy="34" r="4"/></g>
+        <text x="220" y="38.5" text-anchor="middle">VJF250 · 배선 정리</text>
+        <path class="rule" d="M24 52H416"/>
+        <rect class="inset" x="44" y="66" width="110" height="68" rx="8"/>
+        <text class="big" x="99" y="102" text-anchor="middle"><tspan data-count="34" data-dec="0">34</tspan></text>
+        <text class="sub" x="99" y="122" text-anchor="middle">커넥터 번호 부여</text>
+        <rect class="inset" x="165" y="66" width="110" height="68" rx="8"/>
+        <text class="big acc" x="220" y="102" text-anchor="middle">−<tspan data-count="7" data-dec="0">7</tspan></text>
+        <text class="sub" x="220" y="122" text-anchor="middle">도로 주행용 전장품</text>
+        <rect class="inset" x="286" y="66" width="110" height="68" rx="8"/>
+        <text class="big" x="341" y="102" text-anchor="middle">+<tspan data-count="3" data-dec="0">3</tspan></text>
+        <text class="sub" x="341" y="122" text-anchor="middle">차단 스위치 추가</text>
+        <text class="t2" x="44" y="164">추가 회로 (단순화)</text>
+        <rect class="box-2" x="44" y="176" width="76" height="34" rx="6"/>
+        <text class="sub" x="82" y="197" text-anchor="middle">비상정지 ×2</text>
+        <path class="rule" d="M120 193H136"/>
+        <rect class="box" x="136" y="176" width="60" height="34" rx="6"/>
+        <text class="acc" x="166" y="197" text-anchor="middle">BOTS</text>
+        <path class="rule" d="M196 193H212"/>
+        <rect class="box-2" x="212" y="176" width="92" height="34" rx="6"/>
+        <text class="sub" x="258" y="197" text-anchor="middle">스타터 릴레이</text>
+        <path class="rule" d="M304 193H320"/>
+        <rect class="box-2" x="320" y="176" width="76" height="34" rx="6"/>
+        <text class="sub" x="358" y="197" text-anchor="middle">스타터 모터</text>
+        <g class="det"><circle class="tgt" cx="166" cy="176" r="5"/>
+        <text class="sub" x="44" y="244">검차 당일 BOTS 고장 → 릴레이 손상 → 원인 특정까지 하룻밤</text></g>
+      </svg>
+    </div>
+    <div class="body">
+      <p>과 첫 포뮬러 출전에서 순정 VJF250 엔진의 배선을 레이싱카에 맞게 다시 짜는 일을 맡았다. 팀은 전원 2학년, 네 명이었다.</p>
+      <div class="pills">
+        <span class="pill">회로도 작성</span><span class="pill">하네스 제작</span><span class="pill">비상정지 회로</span><span class="pill">멀티미터 진단</span>
+      </div>
+      <div class="case">
+        <dl>
+          <dt>문제</dt><dd>학과는 그동안 BAJA와 EV 대회에만 나갔고, 2026년 처음으로 포뮬러와 EV에 동시에 출전했다. 선배들은 EV에 집중했기 때문에 포뮬러는 2학년 네 명이 아무것도 모르는 상태에서 시작했다.</dd>
+          <dt>접근</dt><dd>정비 매뉴얼 회로도에 부품마다 역할을 직접 적어 가며 엔진 전장품(CPS, TPS, MAP/IAT, O2 센서, 인젝터, 연료펌프 릴레이 등)을 공부했다. 커넥터 34개에 번호를 매기고, 방향지시등·전조등·경적 같은 도로 주행용 전장품 7종의 배선을 걷어냈다. 추가 배선(주·보조 비상정지 스위치, BOTS, 브레이크등, 시동 회로)은 따로 회로도를 그려 규정에 맞게 넣고, 차체에 장착해 선을 정리했다.</dd>
+          <dt>막혔던 점</dt><dd class="em">검차 1시간 전까지 시동은 잘 걸렸다. 그런데 다른 파트 작업 중 브레이크 페달이 과하게 밟혀 BOTS가 고장 났고, 이 사실을 모른 채 검차에 들어갔다. 시동이 걸리지 않았고 재시도 중 스타터 릴레이에서 연기가 나 1차 검차에서 탈락했다. 그날 밤 숙소에서 추가 배선을 전부 다시 만들었고, 다음 날 아침 <span class="hl">스위치가 하나씩 고장 났다고 가정하며 멀티미터로 측정해 원인을 BOTS로 특정했다.</span><svg class="brk" viewBox="0 0 12 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M1.5 1.5c4 .4 7.2.2 9 .9.4 19 .5 38 .1 56.8-2.6.6-5.6.5-9 .3"/></svg><span class="note" aria-hidden="true">하나씩 가정하고 재기</span></dd>
+          <dt>결과</dt><dd>BOTS와 스타터 릴레이를 교체해 검차 마감 3분 전에 시동을 살렸다. 하지만 폭우 속에서 차를 옮기는 동안 방수가 안 된 배선이 젖으면서 검차 순간 다시 시동이 걸리지 않았고, 최종 검차는 통과하지 못했다.</dd>
+          <dt>배운 점</dt><dd>다른 파트의 작업도 내 회로를 망가뜨릴 수 있다는 것, 고장 진단 순서는 현장이 아니라 미리 만들어 둬야 한다는 것, 방수와 핵심 부품 여분은 남는 시간에 하는 일이 아니라는 것. 이 세 가지를 <a class="ilink" href="../../projects/ev-wiring-lead/index.html">2027 EV 배선</a>에 그대로 가져간다.</dd>
+        </dl>
+      </div>
+      <figure class="shot"><img src="../../assets/img/vjf250-harness.jpg" alt="포뮬러 차체에 장착한 VJF250 엔진과 배선 하네스" width="720" height="960" loading="lazy"><figcaption>장착 중인 엔진 하네스</figcaption></figure>
+    </div>
+  </article>
+  <footer class="page-foot"><span class="clock">Seoul, South Korea</span><button class="robot" type="button" aria-label="Poke the robot"><svg class="doodle doodle-robot" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path pathLength="1" d="M16 9V5.5"/><circle pathLength="1" class="a" cx="16" cy="4" r="1.6"/><path pathLength="1" d="M7.6 9.6c5.6-1 11.2-1.1 16.9.1 1.1 4.7 1.1 9.4-.1 14.2-5.5 1-11.1 1-16.7 0-1.2-4.8-1.2-9.6-.1-14.3z"/><path pathLength="1" d="M5.2 14.5v4.5M26.8 14.5v4.5"/><g class="eyes"><path pathLength="1" class="f" d="M12.3 14.8v2M19.7 14.8v2"/></g><path pathLength="1" class="f" d="M12.6 20.2c2.1 1.5 4.7 1.5 6.8 0"/></svg></button><span class="bubble" role="status"></span></footer>
+</main>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

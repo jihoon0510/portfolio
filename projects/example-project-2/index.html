@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Containerized Task Queue · Alex Kim</title>
+<meta name="description" content="Distributed Redis-backed job queue with automatic retries, dead-letter queues, and horizontal worker scaling.">
+<meta name="theme-color" content="#fcfaf6">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:title" content="Containerized Task Queue · Alex Kim">
+<meta property="og:description" content="Distributed Redis-backed job queue with automatic retries, dead-letter queues, and horizontal worker scaling.">
+<link rel="canonical" href="https://yourdomain.me/projects/example-project-2/">
+<meta property="og:url" content="https://yourdomain.me/projects/example-project-2/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://yourdomain.me/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Alex Kim">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Containerized Task Queue · Alex Kim">
+<meta name="twitter:description" content="Distributed Redis-backed job queue with automatic retries, dead-letter queues, and horizontal worker scaling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark'){document.documentElement.dataset.theme='dark';document.querySelector('meta[name=theme-color]').content='#0d1014'}}catch(e){}</script>
+</head>
+<body>
+<button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg></button>
+<main>
+  <a class="back" href="/">← Alex Kim</a>
+  <h1 class="doc-title">Containerized Task Queue</h1>
+  <p class="doc-meta">2024 · Systems project</p>
+  <article class="proj reveal d2">
+    <div class="art">
+      <span class="badge">distributed · redis</span>
+      <a class="ex" href="https://github.com/your-github/example-project-2" target="_blank" rel="noopener" aria-label="GitHub repository">↗</a>
+      <svg viewBox="0 0 440 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Task queue worker monitor showing 500 jobs per second burst throughput and dead-letter queue isolation">
+        <rect class="win" x="24" y="16" width="392" height="290" rx="12"/>
+        <g class="dots"><circle cx="42" cy="34" r="4"/><circle cx="56" cy="34" r="4"/><circle cx="70" cy="34" r="4"/></g>
+        <text x="220" y="38.5" text-anchor="middle">Worker Pool · Load Test</text>
+        <path class="rule" d="M24 52H416"/>
+        <rect class="inset" x="44" y="72" width="166" height="84" rx="10"/>
+        <text x="60" y="98">Peak throughput</text>
+        <text class="big" x="60" y="136"><tspan data-count="500" data-dec="0">500</tspan><tspan class="sub"> jobs/s</tspan></text>
+        <rect class="inset" x="230" y="72" width="166" height="84" rx="10"/>
+        <text x="246" y="98">Lost jobs on crash</text>
+        <text class="big acc" x="246" y="136">0</text>
+        <rect class="inset" x="44" y="176" width="352" height="72" rx="10"/>
+        <text class="t2" x="60" y="206">Producer → Redis Streams → Worker Pool</text>
+        <text x="60" y="230">Exponential backoff · Dead-letter queue · Graceful shutdown</text>
+      </svg>
+    </div>
+    <div class="body">
+      <p>Built a lightweight distributed job queue with Redis and Docker supporting automatic retries, dead-letter isolation, and horizontal worker scaling.</p>
+      <div class="pills">
+        <span class="pill">Redis Streams</span><span class="pill">Docker</span><span class="pill">Python</span>
+      </div>
+      <div class="case">
+        <dl>
+          <dt>Problem</dt><dd>Background batch jobs ran inside the web process, timing out requests and losing state on container restarts.</dd>
+          <dt>Approach</dt><dd>Moved execution to stateless Docker workers consuming Redis Streams consumer groups with visibility timeouts and exponential backoff.</dd>
+          <dt>Result</dt><dd>Sustained 500 jobs/sec under synthetic burst tests with zero lost jobs across forced worker kills.</dd>
+        </dl>
+        <div class="case-links"><a href="https://github.com/your-github/example-project-2" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </div>
+  </article>
+  <footer class="page-foot"><span class="clock">Seoul, South Korea</span><button class="robot" type="button" aria-label="Poke the robot"><svg class="doodle doodle-robot" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path pathLength="1" d="M16 9V5.5"/><circle pathLength="1" class="a" cx="16" cy="4" r="1.6"/><path pathLength="1" d="M7.6 9.6c5.6-1 11.2-1.1 16.9.1 1.1 4.7 1.1 9.4-.1 14.2-5.5 1-11.1 1-16.7 0-1.2-4.8-1.2-9.6-.1-14.3z"/><path pathLength="1" d="M5.2 14.5v4.5M26.8 14.5v4.5"/><g class="eyes"><path pathLength="1" class="f" d="M12.3 14.8v2M19.7 14.8v2"/></g><path pathLength="1" class="f" d="M12.6 20.2c2.1 1.5 4.7 1.5 6.8 0"/></svg></button><span class="bubble" role="status"></span></footer>
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>
